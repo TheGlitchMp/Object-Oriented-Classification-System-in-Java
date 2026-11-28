@@ -41,11 +41,11 @@ public class Main {
         while (true) {
             System.out.print("Petal length (cm): ");
             if (!input.hasNextLine()) { return; }
-            String lengthText = input.nextLine().trim();
+            String lengthText = input.nextLine();
             if (lengthText.equalsIgnoreCase("q")) { return; }
             System.out.print("Petal width (cm): ");
             if (!input.hasNextLine()) { return; }
-            String widthText = input.nextLine().trim();
+            String widthText = input.nextLine();
             if (widthText.equalsIgnoreCase("q")) { return; }
             try {
                 double length = Double.parseDouble(lengthText);
