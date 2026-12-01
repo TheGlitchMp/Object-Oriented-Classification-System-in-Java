@@ -1,1 +1,83 @@
-# Object-Oriented-Classification-System-in-Java
+# Object-Oriented Classification System in Java
+
+**Course:** CSC245 – Fall 2026  
+**Student:** Mohamad Mortada  
+
+## Project Description
+
+This project implements a K-Nearest Neighbors (KNN) classification system using Java.
+
+The program classifies flowers into three species: Setosa, Versicolor, and Virginica, based on two measurements: petal length and petal width.
+
+It uses Euclidean distance to find the three closest flowers and predicts the species based on the majority vote of those neighbors.
+
+## Technologies Used
+
+- Java
+- Object-Oriented Programming
+- ArrayList
+- K-Nearest Neighbors (KNN) algorithm
+
+## Project Structure
+
+All Java source files are located in `src/project/`.
+
+| File | Description |
+|---|---|
+| `FlowerObservation.java` | Stores flower measurements and species. |
+| `Classifier.java` | Defines the classification interface. |
+| `KNNClassifier.java` | Implements the KNN algorithm. |
+| `IrisDataset.java` | Provides the training and test data. |
+| `TestObservation.java` | Stores test flowers and their expected species. |
+| `Main.java` | Runs the main program. |
+| `ProjectTests.java` | Runs tests to check the program. |
+
+## Requirements
+
+- Java JDK 21 or later
+
+## How to Compile
+
+Open the terminal in the main project directory and run:
+
+```bash
+javac -d out src/project/*.java
+```
+
+## How to Run
+
+To start the program:
+
+```bash
+java -cp out project.Main
+```
+
+To run the evaluation mode:
+
+```bash
+java -cp out project.Main --evaluate
+```
+
+To run the project tests:
+
+```bash
+java -cp out project.ProjectTests
+```
+
+## Testing
+
+The project includes tests for:
+
+- Euclidean distance calculation.
+- Classification accuracy.
+- Invalid measurements and inputs.
+- Null and unlabeled reference observations.
+- Repeated classification.
+- Equal votes and distance ties.
+- Majority voting.
+
+**Latest test result: 14/14 checks passed.**
+
+## Notes
+
+This project was developed as part of the CSC245 course project at the Lebanese American University (LAU).
