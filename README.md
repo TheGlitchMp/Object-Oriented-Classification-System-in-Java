@@ -72,6 +72,18 @@ Run the project tests (Section 6 checks):
 ```bash
 java -cp out project.ProjectTests
 ```
+## Running the Project in Eclipse
+
+1. Open Eclipse IDE.
+2. Select **File → Import**.
+3. Choose **General → Existing Projects into Workspace**.
+4. Select the folder containing the downloaded project.
+5. Make sure the project is selected and click **Finish**.
+6. In the Package Explorer, open `src → project`.
+7. Right-click `ProjectTests.java`.
+8. Select **Run As → Java Application**.
+
+Make sure Java is configured correctly in Eclipse before running the project.
 
 **Main class:** `project.Main`
 
