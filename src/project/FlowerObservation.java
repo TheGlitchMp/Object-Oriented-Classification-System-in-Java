@@ -22,7 +22,7 @@ public class FlowerObservation {
     }
 
     private static void validatePositiveMeasurement(double value, String name) {
-        if (value <= 0 || Double.isInfinite(value)|| Double.isNaN(value) {
+        if (value <= 0 || Double.isInfinite(value)|| Double.isNaN(value)) {
             throw new IllegalArgumentException(name + " must be a positive number");
         }
     }
