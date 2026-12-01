@@ -44,25 +44,36 @@ Open the terminal in the main project directory and run:
 javac -d out src/project/*.java
 ```
 
-## How to Run
+## How to compile and run
 
-To start the program:
+```bash
+git clone https://github.com/TheGlitchMp/Object-Oriented-Classification-System-in-Java.git
+cd Object-Oriented-Classification-System-in-Java
+
+mkdir -p out
+javac -d out src/project/*.java
+```
+
+Run the main program (evaluates the 10 supplied test observations, then
+asks for a new flower; type `q` to quit):
 
 ```bash
 java -cp out project.Main
 ```
 
-To run the evaluation mode:
+Evaluate only, without the interactive prompt:
 
 ```bash
 java -cp out project.Main --evaluate
 ```
 
-To run the project tests:
+Run the project tests (Section 6 checks):
 
 ```bash
 java -cp out project.ProjectTests
 ```
+
+**Main class:** `project.Main`
 
 ## Testing
 
