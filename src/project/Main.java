@@ -59,7 +59,7 @@ public class Main {
                 System.out.println("Invalid input: " + exception.getMessage());
             }
             System.out.println();
-            input.close();
+            
         }
         
     }
